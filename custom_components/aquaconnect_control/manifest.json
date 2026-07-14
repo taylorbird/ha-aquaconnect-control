@@ -1,0 +1,14 @@
+{
+  "domain": "aquaconnect_control",
+  "name": "AquaConnect Control",
+  "codeowners": [
+    "@taylorbird"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/taylorbird/ha-aquaconnect-control",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/taylorbird/ha-aquaconnect-control/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
